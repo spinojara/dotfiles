@@ -117,7 +117,7 @@ end
 
 -- Mouse
 hl.bind("ALT + mouse:272", hl.dsp.window.drag(), { mouse = true })
-hl.bind("ALT + mouse:272", hl.dsp.window.float(), { mouse = true, click = true })
+hl.bind("ALT + mouse:272", hl.dsp.window.float(), { click = true })
 hl.bind("ALT + SHIFT + mouse:272", hl.dsp.window.resize(), { mouse = true })
 
 -- Audio
